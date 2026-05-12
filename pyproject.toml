@@ -1,0 +1,46 @@
+[project]
+name = "rtn-analysis"
+version = "0.1.0"
+description = "Processing and analysis pipeline for detecting/characterizing RTN on detectors."
+authors = [
+    {name = 'William Bevidas', email = 'wab5202@psu.edu'}
+]
+dependencies = [
+    "ipykernel>=6.29.5",
+    "numpy>=2.1.1",
+    "scipy>=1.14.1",
+    "scikit-learn>=1.5.1",
+    "matplotlib>=3.9.2",
+    "astropy>=6.1.3",
+    "tqdm>=4.66.5",
+    "seaborn>=0.13.2",
+    "scalene>=1.5.45",
+    "fast-histogram>=0.14",
+    "h5py>=3.13.0",
+    "hdf5plugin>=5.0.0",
+    "joblib>=1.4.2",
+    "tqdm_joblib>=0.0.5",
+    "numba>=0.61.2",
+    "emcee>=3.1.6",
+    "corner>=2.2.3",
+    "ipywidgets>=8.1.8",
+]
+readme = "README.md"
+requires-python = ">= 3.10"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.rye]
+managed = true
+dev-dependencies = [
+    "ruff>=0.6.4",
+    "jupyter>=1.1.1",
+]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rtn"]

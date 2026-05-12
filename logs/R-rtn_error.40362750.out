@@ -1,0 +1,10 @@
+Moving into Bill's folder: /storage/work/wab5202/rtn-analysis
+Starting job
+Job id: 40362750
+Mon Jun 30 13:33:27 EDT 2025
+Changing into /storage/work/wab5202/rtn-analysis
+Activating environments
+Python 3.12.5
+Calling script
+Mon Jun 30 13:33:27 EDT 2025
+slurmstepd: error: *** JOB 40362750 ON p-sc-2540 CANCELLED AT 2025-06-30T13:34:21 ***
